@@ -1,0 +1,117 @@
+/* App.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #eef1f8;
+  min-height: 100vh;
+}
+
+/* Main container */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+  padding: 40px;
+}
+
+/* Card */
+.header {
+  width: 350px;
+  background: #fff;
+  padding: 35px 30px;
+  border-radius: 28px;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+  transition: 0.3s ease;
+}
+
+.header:hover {
+  transform: translateY(-5px);
+}
+
+/* Profile image */
+.header img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 22px;
+}
+
+/* Name */
+.header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 4px;
+  line-height: 1;
+}
+
+/* Username */
+.header span {
+  display: block;
+  color: #999;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+/* Buttons */
+.header button {
+  position: absolute;
+  top: 35px;
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 14px;
+  background: #f6f6f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #5d5d5d;
+  transition: 0.2s;
+}
+
+.header button:hover {
+  background: #ececec;
+}
+
+.header button:nth-of-type(1) {
+  right: 80px;
+}
+
+.header button:nth-of-type(2) {
+  right: 30px;
+  color: #3b82f6;
+}
+
+/* Description */
+.center {
+  color: #444;
+  font-size: 16px;
+  line-height: 1.7;
+  margin-top: 10px;
+  margin-bottom: 28px;
+}
+
+/* Footer */
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  font-size: 14px;
+  color: #b0b0b0;
+}
+
+.footer span:first-child,
+.footer span:nth-child(2) {
+  color: #555;
+  font-weight: 600;
+}

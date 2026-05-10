@@ -1,0 +1,92 @@
+[
+  {
+    "image": "https://randomuser.me/api/portraits/men/1.jpg",
+    "name": "Tobias Whetton",
+    "username": "@tobias",
+    "description": "Engineer, designer & developer that can be found inhabiting coffee houses",
+    "points": 321,
+    "friends": 30,
+    "joinDate": "Joined Apr 2020"
+  },
+  {
+    "image": "https://randomuser.me/api/portraits/women/2.jpg",
+    "name": "Sophia Carter",
+    "username": "@sophia",
+    "description": "UI/UX designer passionate about clean and minimal interfaces",
+    "points": 450,
+    "friends": 54,
+    "joinDate": "Joined Jun 2021"
+  },
+  {
+    "image": "https://randomuser.me/api/portraits/men/3.jpg",
+    "name": "Liam Anderson",
+    "username": "@liam",
+    "description": "Frontend developer who loves React and modern web technologies",
+    "points": 289,
+    "friends": 41,
+    "joinDate": "Joined Jan 2019"
+  },
+  {
+    "image": "https://randomuser.me/api/portraits/women/4.jpg",
+    "name": "Emma Wilson",
+    "username": "@emma",
+    "description": "Creative photographer capturing moments from everyday life",
+    "points": 512,
+    "friends": 67,
+    "joinDate": "Joined Aug 2022"
+  },
+  {
+    "image": "https://randomuser.me/api/portraits/men/5.jpg",
+    "name": "Noah Martinez",
+    "username": "@noah",
+    "description": "Full-stack developer and open-source contributor",
+    "points": 378,
+    "friends": 49,
+    "joinDate": "Joined Dec 2020"
+  },
+  {
+    "image": "https://randomuser.me/api/portraits/women/6.jpg",
+    "name": "Olivia Brown",
+    "username": "@olivia",
+    "description": "Digital artist exploring colors, shapes and storytelling",
+    "points": 601,
+    "friends": 73,
+    "joinDate": "Joined Mar 2018"
+  },
+  {
+    "image": "https://randomuser.me/api/portraits/men/7.jpg",
+    "name": "James Walker",
+    "username": "@james",
+    "description": "Backend engineer building scalable APIs and systems",
+    "points": 267,
+    "friends": 28,
+    "joinDate": "Joined Nov 2021"
+  },
+  {
+    "image": "https://randomuser.me/api/portraits/women/8.jpg",
+    "name": "Ava Thompson",
+    "username": "@ava",
+    "description": "Content creator and social media strategist",
+    "points": 489,
+    "friends": 64,
+    "joinDate": "Joined Jul 2019"
+  },
+  {
+    "image": "https://randomuser.me/api/portraits/men/9.jpg",
+    "name": "Ethan Harris",
+    "username": "@ethan",
+    "description": "Tech enthusiast and startup founder sharing coding tips",
+    "points": 345,
+    "friends": 38,
+    "joinDate": "Joined Feb 2023"
+  },
+  {
+    "image": "https://randomuser.me/api/portraits/women/10.jpg",
+    "name": "Mia Johnson",
+    "username": "@mia",
+    "description": "Marketing expert helping brands grow online presence",
+    "points": 530,
+    "friends": 59,
+    "joinDate": "Joined Sep 2020"
+  }
+]
